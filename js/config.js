@@ -36,11 +36,11 @@ window.CONFIG = {
        Para adicionar uma foto, copie um bloco { ... }, e troque o arquivo. */
     fotos: [
       { arquivo: "assets/img/colar-infinito.webp", formato: "polaroid", legenda: "um infinito no colar", alt: "Alessandra no carro, com um colar de infinito" },
-      { arquivo: "assets/img/saia-florida.webp",   formato: "solta",    legenda: "um jardim inteiro na saia", alt: "Foto no espelho, de saia longa florida" },
-      { arquivo: "assets/img/no-carro.webp",       formato: "polaroid", legenda: "esse olhar calmo", alt: "Alessandra no carro, de tranças e blusa preta" },
-      { arquivo: "assets/img/vestido-preto.webp",    formato: "filme", legenda: "elegante sem esforço", alt: "Foto no espelho, de vestido preto e tênis branco" },
-      { arquivo: "assets/img/vestido-vermelho.webp", formato: "filme", legenda: "e esse vermelho?", alt: "Foto no espelho, de vestido vermelho" },
-      { arquivo: "assets/img/preto-e-branco.webp",   formato: "filme", legenda: "linda até sem cor", alt: "Foto no espelho em preto e branco, de jaqueta jeans" },
+      { arquivo: "assets/img/saia-florida.webp",   formato: "solta",    legenda: "um jardim inteiro na saia (Gostei achei bonito esse vestido)", alt: "Foto no espelho, de saia longa florida" },
+      { arquivo: "assets/img/no-carro.webp",       formato: "polaroid", legenda: "esse olhar calmo (farmando aura KKKK)", alt: "Alessandra no carro, de tranças e blusa preta" },
+      { arquivo: "assets/img/vestido-preto.webp",    formato: "filme", legenda: "elegante sem esforço (seloko linda demais)", alt: "Foto no espelho, de vestido preto e tênis branco" },
+      { arquivo: "assets/img/vestido-vermelho.webp", formato: "filme", legenda: "e esse vermelho? (COMBINOU PAKAS)", alt: "Foto no espelho, de vestido vermelho" },
+      { arquivo: "assets/img/preto-e-branco.webp",   formato: "filme", legenda: "linda até sem cor (FILTRO ESCURO KKKKKKKKKK)", alt: "Foto no espelho em preto e branco, de jaqueta jeans" },
     ],
   },
 
@@ -49,11 +49,11 @@ window.CONFIG = {
     /* Cada linha entre aspas é um parágrafo. Reescreva com as suas palavras. */
     paragrafos: [
       "Faz mais ou menos um mês que a gente conversa. É pouco tempo, eu sei, e mesmo assim já tem coisa que eu não quero guardar só comigo.",
-      "Eu estava numa fase pesada. Problema em casa, problema de dinheiro, tudo junto, e fui ficando triste e cansado por dentro. Você percebeu. E, em vez de deixar passar, parou para me escrever.",
-      "Quando li, me senti querido. Os problemas não sumiram, e nem precisava. O que mudou foi que, por um momento, eu não estava carregando tudo sozinho.",
-      "Eu admiro esse seu jeito de prestar atenção, de se preocupar, de tentar entender e de não ter medo de demonstrar carinho. Isso é raro, e eu não quero tratar como se fosse qualquer coisa.",
-      "Acho bonito, e um pouco surpreendente, como alguém que chegou há tão pouco tempo já desperta tanta coisa boa em mim. Não vou fingir que já sei tudo sobre você. Ainda tem muito para descobrir, e eu quero descobrir.",
-      "Sem pressa. Quero continuar te conhecendo no nosso tempo e ver o que a gente consegue construir juntos. E quando o dia difícil for o seu, quero estar por perto do mesmo jeito.",
+      "O que eu sinto por você, não é aquela paixão momentânea ou, apenas um sentimento, Na verdade, eu sinto que com você eu posso ser fraco, posso ser simplesmente eu, eu amo essa sensação com você.",
+      "No dia 08/12 quando você fez aquele texto, eu não apenas fiquei feliz e com vergonha, eu senti que eu quero ter um futuro com você, compartilhar a vida com você, eu simplesmente chorei... de amor nesse dia PORQUE EU TE AMOOOOOOOoO",
+      "Eu admiro esse seu jeito de prestar atenção, de se preocupar, de tentar entender e de não ter medo de demonstrar carinho. Simplesmente eu amo seu jeito de ser, de falar comigo, EU AMOOOOOOOOOOOO TUDOOOOOOOO SEU",
+      "Acho bonito, e um pouco surpreendente, como alguém que chegou há tão pouco tempo já desperta tanta coisa boa em mim (FARMOU MUITA AURA VIUU KAKAKA). Não vou fingir que já sei tudo sobre você. Ainda tem muito para descobrir, e POR ISSO ESTOU MUITO ANSIOSO PARA SABER MAIS E MAIS MUHAHAHAHAH",
+      "Sem pressa. Quero continuar te conhecendo no nosso tempo e principalmente no SEU TEMPO VIU PRINCESA, e ver o que a gente consegue construir juntos. E quando o dia difícil for o seu, quero estar por perto do mesmo jeito.",
       "Obrigado por ter cuidado de mim. Sou muito grato por ter te encontrado.",
     ],
     despedida: "Com carinho,",
